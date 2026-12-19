@@ -2,7 +2,12 @@
     "name": "b13/container-example",
     "description": "Container Example - Example for EXT:container",
     "type": "typo3-cms-extension",
-    "homepage": "https://b13.com",
+    "homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=container-example",
+    "support": {
+        "docs": "https://github.com/b13/container-example#readme",
+        "source": "https://github.com/b13/container-example",
+        "issues": "https://github.com/b13/container-example/issues"
+    },
     "license": ["GPL-2.0-or-later"],
     "require": {
         "b13/container": "*"
